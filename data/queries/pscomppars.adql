@@ -1,0 +1,6 @@
+SELECT pl_name, hostname, discoverymethod, tran_flag, rv_flag, ttv_flag,
+       pl_rade, pl_radeerr1, pl_radeerr2, pl_radelim, pl_rade_reflink,
+       pl_bmasse, pl_bmasseerr1, pl_bmasseerr2, pl_bmasselim, pl_bmassprov,
+       pl_bmasse_reflink
+FROM pscomppars
+ORDER BY pl_name

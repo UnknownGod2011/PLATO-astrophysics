@@ -1,0 +1,7 @@
+kind,statistic,observed,replicated_q05,replicated_q95
+normal,below_q05,24,16.0,36.0
+normal,above_q95,29,16.0,35.0
+robust,below_q05,23,16.0,36.0
+robust,above_q95,26,16.0,35.049999999999955
+curved,below_q05,18,16.0,36.0
+curved,above_q95,35,15.0,35.0

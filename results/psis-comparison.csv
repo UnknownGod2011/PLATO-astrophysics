@@ -1,0 +1,3 @@
+model,elpd_difference_vs_normal,paired_planet_se,paired_host_se,largest_positive_contribution,planet
+robust,1.952683,3.705016,3.962737,3.214274,Kepler-138 b
+curved,26.77493,10.83117,14.58759,3.523009,Kepler-138 b

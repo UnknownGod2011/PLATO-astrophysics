@@ -1,0 +1,6 @@
+data/clean/*.csv -text whitespace=cr-at-eol
+*.adql text eol=lf
+*.nc binary
+*.gz binary
+*.png binary
+*.pdf binary

@@ -1,0 +1,10 @@
+SELECT pl_name, hostname, default_flag, soltype, pl_refname, pl_pubdate,
+       releasedate, rowupdate, discoverymethod, tran_flag, rv_flag, ttv_flag,
+       pl_orbincl, pl_orbinclerr1, pl_orbinclerr2, pl_orbincllim,
+       pl_rade, pl_radeerr1, pl_radeerr2, pl_radelim,
+       pl_masse, pl_masseerr1, pl_masseerr2, pl_masselim,
+       pl_bmasse, pl_bmasseerr1, pl_bmasseerr2, pl_bmasselim, pl_bmassprov,
+       pl_cmasse, pl_cmasseerr1, pl_cmasseerr2, pl_cmasselim,
+       pl_msinie, pl_msinieerr1, pl_msinieerr2, pl_msinielim
+FROM ps
+ORDER BY pl_name, default_flag DESC, pl_pubdate DESC, pl_refname

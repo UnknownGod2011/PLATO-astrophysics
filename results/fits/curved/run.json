@@ -1,0 +1,50 @@
+{
+  "source": "data/clean/ps-default.csv",
+  "input_sha256": "edca68bf742895aa4371d200ad8baff10bbd2814bfe9c75451ad794a45a69d2d",
+  "max_reported_radius": 4,
+  "model": "curved",
+  "errors": "endpoint",
+  "prior": "default",
+  "sample_size": 503,
+  "hosts": 333,
+  "radius_local_width": [],
+  "mass_local_width": [],
+  "seed": 53830,
+  "tuning_per_chain": 450,
+  "max_order_per_half": 32,
+  "elapsed_seconds": 667.6,
+  "software": {
+    "python": "3.12.6",
+    "pymc": "5.28.5",
+    "pytensor": "2.38.3",
+    "numpy": "2.4.6",
+    "arviz": "0.23.4",
+    "nuts_backend": "numpyro"
+  },
+  "diagnostics": {
+    "chains": 4,
+    "draws_per_chain": 800,
+    "divergences": 0,
+    "max_rhat": 1.0014024921892384,
+    "min_bulk_ess": 1776.584110216589,
+    "min_tail_ess": 1823.5950659617586,
+    "max_relative_mcse_mean": 0.024417552078736075,
+    "min_bfmi": 0.9786730789139746,
+    "max_tree_depth": 6,
+    "tree_depth_10_or_more": 0
+  },
+  "quadrature": {
+    "max_log_likelihood_change_per_planet": 4.0788407091874035e-05,
+    "max_planet": "HD 224018 b",
+    "p99_log_likelihood_change": 5.096170196949858e-10,
+    "max_total_log_likelihood_change": 4.104875744381786e-05
+  },
+  "joint_planet_psis": {
+    "elpd": -1893.3164401087479,
+    "se": 33.14955710285046,
+    "p_loo": 9.313640824411323,
+    "good_k": 0.7,
+    "max_k": 0.553148972004002,
+    "above_threshold": 0
+  }
+}

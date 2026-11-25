@@ -1,0 +1,26 @@
+{
+  "ps": {
+    "table": "ps",
+    "source_doi": "https://doi.org/10.26133/NEA12",
+    "retrieved_utc": "2026-11-25T20:49:22+00:00",
+    "query": "SELECT pl_name, hostname, default_flag, soltype, pl_refname, pl_pubdate,\n       releasedate, rowupdate, discoverymethod, tran_flag, rv_flag, ttv_flag,\n       pl_orbincl, pl_orbinclerr1, pl_orbinclerr2, pl_orbincllim,\n       pl_rade, pl_radeerr1, pl_radeerr2, pl_radelim,\n       pl_masse, pl_masseerr1, pl_masseerr2, pl_masselim,\n       pl_bmasse, pl_bmasseerr1, pl_bmasseerr2, pl_bmasselim, pl_bmassprov,\n       pl_cmasse, pl_cmasseerr1, pl_cmasseerr2, pl_cmasselim,\n       pl_msinie, pl_msinieerr1, pl_msinieerr2, pl_msinielim\nFROM ps\nORDER BY pl_name, default_flag DESC, pl_pubdate DESC, pl_refname\n",
+    "request_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+pl_name%2C+hostname%2C+default_flag%2C+soltype%2C+pl_refname%2C+pl_pubdate%2C%0A+++++++releasedate%2C+rowupdate%2C+discoverymethod%2C+tran_flag%2C+rv_flag%2C+ttv_flag%2C%0A+++++++pl_orbincl%2C+pl_orbinclerr1%2C+pl_orbinclerr2%2C+pl_orbincllim%2C%0A+++++++pl_rade%2C+pl_radeerr1%2C+pl_radeerr2%2C+pl_radelim%2C%0A+++++++pl_masse%2C+pl_masseerr1%2C+pl_masseerr2%2C+pl_masselim%2C%0A+++++++pl_bmasse%2C+pl_bmasseerr1%2C+pl_bmasseerr2%2C+pl_bmasselim%2C+pl_bmassprov%2C%0A+++++++pl_cmasse%2C+pl_cmasseerr1%2C+pl_cmasseerr2%2C+pl_cmasselim%2C%0A+++++++pl_msinie%2C+pl_msinieerr1%2C+pl_msinieerr2%2C+pl_msinielim%0AFROM+ps%0AORDER+BY+pl_name%2C+default_flag+DESC%2C+pl_pubdate+DESC%2C+pl_refname%0A&format=csv",
+    "count_query": "SELECT COUNT(*) AS n FROM ps",
+    "count_request_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+COUNT%28%2A%29+AS+n+FROM+ps&format=csv",
+    "rows": 40428,
+    "uncompressed_bytes": 12873021,
+    "uncompressed_sha256": "d8a2b9925412241c1ff14554b28943b904181621889aae66023a180ffbe0dd3a"
+  },
+  "pscomppars": {
+    "table": "pscomppars",
+    "source_doi": "https://doi.org/10.26133/NEA13",
+    "retrieved_utc": "2026-11-25T20:49:19+00:00",
+    "query": "SELECT pl_name, hostname, discoverymethod, tran_flag, rv_flag, ttv_flag,\n       pl_rade, pl_radeerr1, pl_radeerr2, pl_radelim, pl_rade_reflink,\n       pl_bmasse, pl_bmasseerr1, pl_bmasseerr2, pl_bmasselim, pl_bmassprov,\n       pl_bmasse_reflink\nFROM pscomppars\nORDER BY pl_name\n",
+    "request_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+pl_name%2C+hostname%2C+discoverymethod%2C+tran_flag%2C+rv_flag%2C+ttv_flag%2C%0A+++++++pl_rade%2C+pl_radeerr1%2C+pl_radeerr2%2C+pl_radelim%2C+pl_rade_reflink%2C%0A+++++++pl_bmasse%2C+pl_bmasseerr1%2C+pl_bmasseerr2%2C+pl_bmasselim%2C+pl_bmassprov%2C%0A+++++++pl_bmasse_reflink%0AFROM+pscomppars%0AORDER+BY+pl_name%0A&format=csv",
+    "count_query": "SELECT COUNT(*) AS n FROM pscomppars",
+    "count_request_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+COUNT%28%2A%29+AS+n+FROM+pscomppars&format=csv",
+    "rows": 6473,
+    "uncompressed_bytes": 2270232,
+    "uncompressed_sha256": "7e381855fb0284a7f5a5cc4ae5eb94bad57c84402d2682c8e608b80c83565129"
+  }
+}

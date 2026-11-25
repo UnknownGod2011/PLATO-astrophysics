@@ -1,0 +1,37 @@
+{
+  "source": "data/clean/ps-default.csv",
+  "input_sha256": "edca68bf742895aa4371d200ad8baff10bbd2814bfe9c75451ad794a45a69d2d",
+  "max_reported_radius": 4,
+  "model": "robust",
+  "errors": "symmetric",
+  "prior": "default",
+  "excluded_reference_bibcode": null,
+  "sample_size": 503,
+  "hosts": 333,
+  "radius_local_width": [],
+  "mass_local_width": [],
+  "seed": 53830,
+  "tuning_per_chain": 200,
+  "max_order_per_half": 32,
+  "elapsed_seconds": 91.0,
+  "software": {
+    "python": "3.12.6",
+    "pymc": "5.28.5",
+    "pytensor": "2.38.3",
+    "numpy": "2.4.6",
+    "arviz": "0.23.4",
+    "nuts_backend": "numpyro"
+  },
+  "diagnostics": {
+    "chains": 3,
+    "draws_per_chain": 160,
+    "divergences": 0,
+    "max_rhat": 1.0187759145795516,
+    "min_bulk_ess": 199.58433209412644,
+    "min_tail_ess": 192.75306261200936,
+    "max_relative_mcse_mean": 0.0734180372094333,
+    "min_bfmi": 1.0563791545369317,
+    "max_tree_depth": 5,
+    "tree_depth_10_or_more": 0
+  }
+}

@@ -1,0 +1,4 @@
+pl_name,reference_token,source,reason
+KOI-2513.01,,https://doi.org/10.3847/1538-4365/acbcbe,Cañas et al. (2023) classify this grazing 23 Jupiter-mass companion as a brown dwarf in Section 6.1.
+Kepler-47 b,OROSZ_ET_AL__2019,https://doi.org/10.3847/1538-3881/ab0ca0,Orosz et al. (2019) report a one-sided mass interval between zero and 25.8 Earth masses at one sigma.
+KOI-94 c,WEISS_ET_AL__2013,https://doi.org/10.1088/0004-637X/768/1/14,Weiss et al. (2013) explicitly describe this mass constraint as an upper limit.

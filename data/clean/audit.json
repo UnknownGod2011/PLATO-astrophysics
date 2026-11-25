@@ -1,0 +1,1419 @@
+{
+  "catalogs": {
+    "PS": {
+      "rows": 40428,
+      "planets": 6473,
+      "planets_with_multiple_rows": 5537,
+      "excess_rows_per_name": 33955,
+      "excess_rows_per_name_and_reference": 612,
+      "exact_duplicate_projected_rows": 85,
+      "missing": {
+        "pl_rade": 12529,
+        "pl_radeerr1": 13280,
+        "pl_radeerr2": 13280,
+        "pl_masse": 35191,
+        "pl_masseerr1": 35660,
+        "pl_masseerr2": 35660,
+        "pl_bmasse": 32724,
+        "pl_bmasseerr1": 33428,
+        "pl_bmasseerr2": 33428,
+        "pl_cmasse": 40340,
+        "pl_cmasseerr1": 40344,
+        "pl_cmasseerr2": 40344,
+        "pl_msinie": 37657,
+        "pl_msinieerr1": 37931,
+        "pl_msinieerr2": 37931
+      },
+      "nonpositive_unflagged_centers": {
+        "pl_rade": 0,
+        "pl_masse": 0,
+        "pl_bmasse": 0,
+        "pl_cmasse": 0,
+        "pl_msinie": 0
+      },
+      "limit_flags": {
+        "pl_orbincllim": {
+          "-1": 55,
+          "0": 20563,
+          "1": 5,
+          "missing": 19805,
+          "other": 0
+        },
+        "pl_radelim": {
+          "-1": 8,
+          "0": 30637,
+          "1": 1,
+          "missing": 9782,
+          "other": 0
+        },
+        "pl_masselim": {
+          "-1": 12,
+          "0": 4871,
+          "1": 386,
+          "missing": 35159,
+          "other": 0
+        },
+        "pl_bmasselim": {
+          "-1": 14,
+          "0": 7301,
+          "1": 389,
+          "missing": 32724,
+          "other": 0
+        },
+        "pl_cmasselim": {
+          "-1": 0,
+          "0": 88,
+          "1": 0,
+          "missing": 40340,
+          "other": 0
+        },
+        "pl_msinielim": {
+          "-1": 2,
+          "0": 2762,
+          "1": 7,
+          "missing": 37657,
+          "other": 0
+        }
+      },
+      "best_mass_provenance": {
+        "missing": 32724,
+        "Mass": 5237,
+        "Msini": 2439,
+        "Msin(i)/sin(i)": 28
+      },
+      "solution_types": {
+        "Published Confirmed": 20788,
+        "Kepler Project Candidate (q1_q17_dr25_sup_koi)": 2736,
+        "Kepler Project Candidate (q1_q16_koi)": 2723,
+        "Kepler Project Candidate (q1_q17_dr25_koi)": 2719,
+        "Kepler Project Candidate (q1_q17_dr24_koi)": 2702,
+        "Kepler Project Candidate (q1_q12_koi)": 2681,
+        "Kepler Project Candidate (q1_q8_koi)": 2308,
+        "Published Candidate": 2198,
+        "TESS Project Candidate": 1573
+      }
+    },
+    "PS-default": {
+      "rows": 6473,
+      "planets": 6473,
+      "planets_with_multiple_rows": 0,
+      "excess_rows_per_name": 0,
+      "excess_rows_per_name_and_reference": 0,
+      "exact_duplicate_projected_rows": 0,
+      "missing": {
+        "pl_rade": 1632,
+        "pl_radeerr1": 2013,
+        "pl_radeerr2": 2013,
+        "pl_masse": 4257,
+        "pl_masseerr1": 4427,
+        "pl_masseerr2": 4427,
+        "pl_bmasse": 3265,
+        "pl_bmasseerr1": 3466,
+        "pl_bmasseerr2": 3466,
+        "pl_cmasse": 6437,
+        "pl_cmasseerr1": 6437,
+        "pl_cmasseerr2": 6437,
+        "pl_msinie": 5360,
+        "pl_msinieerr1": 5395,
+        "pl_msinieerr2": 5395
+      },
+      "nonpositive_unflagged_centers": {
+        "pl_rade": 0,
+        "pl_masse": 0,
+        "pl_bmasse": 0,
+        "pl_cmasse": 0,
+        "pl_msinie": 0
+      },
+      "limit_flags": {
+        "pl_orbincllim": {
+          "-1": 15,
+          "0": 2097,
+          "1": 5,
+          "missing": 4356,
+          "other": 0
+        },
+        "pl_radelim": {
+          "-1": 5,
+          "0": 4836,
+          "1": 0,
+          "missing": 1632,
+          "other": 0
+        },
+        "pl_masselim": {
+          "-1": 9,
+          "0": 2055,
+          "1": 152,
+          "missing": 4257,
+          "other": 0
+        },
+        "pl_bmasselim": {
+          "-1": 11,
+          "0": 3044,
+          "1": 153,
+          "missing": 3265,
+          "other": 0
+        },
+        "pl_cmasselim": {
+          "-1": 0,
+          "0": 36,
+          "1": 0,
+          "missing": 6437,
+          "other": 0
+        },
+        "pl_msinielim": {
+          "-1": 2,
+          "0": 1106,
+          "1": 5,
+          "missing": 5360,
+          "other": 0
+        }
+      },
+      "best_mass_provenance": {
+        "missing": 3265,
+        "Mass": 2216,
+        "Msini": 982,
+        "Msin(i)/sin(i)": 10
+      },
+      "solution_types": {
+        "Published Confirmed": 6400,
+        "Kepler Project Candidate (q1_q17_dr25_koi)": 69,
+        "TESS Project Candidate": 4
+      }
+    },
+    "PS-confirmed-default": {
+      "rows": 6400,
+      "planets": 6400,
+      "planets_with_multiple_rows": 0,
+      "excess_rows_per_name": 0,
+      "excess_rows_per_name_and_reference": 0,
+      "exact_duplicate_projected_rows": 0,
+      "missing": {
+        "pl_rade": 1632,
+        "pl_radeerr1": 2013,
+        "pl_radeerr2": 2013,
+        "pl_masse": 4184,
+        "pl_masseerr1": 4354,
+        "pl_masseerr2": 4354,
+        "pl_bmasse": 3192,
+        "pl_bmasseerr1": 3393,
+        "pl_bmasseerr2": 3393,
+        "pl_cmasse": 6364,
+        "pl_cmasseerr1": 6364,
+        "pl_cmasseerr2": 6364,
+        "pl_msinie": 5287,
+        "pl_msinieerr1": 5322,
+        "pl_msinieerr2": 5322
+      },
+      "nonpositive_unflagged_centers": {
+        "pl_rade": 0,
+        "pl_masse": 0,
+        "pl_bmasse": 0,
+        "pl_cmasse": 0,
+        "pl_msinie": 0
+      },
+      "limit_flags": {
+        "pl_orbincllim": {
+          "-1": 15,
+          "0": 2028,
+          "1": 5,
+          "missing": 4352,
+          "other": 0
+        },
+        "pl_radelim": {
+          "-1": 5,
+          "0": 4763,
+          "1": 0,
+          "missing": 1632,
+          "other": 0
+        },
+        "pl_masselim": {
+          "-1": 9,
+          "0": 2055,
+          "1": 152,
+          "missing": 4184,
+          "other": 0
+        },
+        "pl_bmasselim": {
+          "-1": 11,
+          "0": 3044,
+          "1": 153,
+          "missing": 3192,
+          "other": 0
+        },
+        "pl_cmasselim": {
+          "-1": 0,
+          "0": 36,
+          "1": 0,
+          "missing": 6364,
+          "other": 0
+        },
+        "pl_msinielim": {
+          "-1": 2,
+          "0": 1106,
+          "1": 5,
+          "missing": 5287,
+          "other": 0
+        }
+      },
+      "best_mass_provenance": {
+        "missing": 3192,
+        "Mass": 2216,
+        "Msini": 982,
+        "Msin(i)/sin(i)": 10
+      },
+      "solution_types": {
+        "Published Confirmed": 6400
+      }
+    },
+    "PS-confirmed-default-R4": {
+      "rows": 3527,
+      "planets": 3527,
+      "planets_with_multiple_rows": 0,
+      "excess_rows_per_name": 0,
+      "excess_rows_per_name_and_reference": 0,
+      "exact_duplicate_projected_rows": 0,
+      "missing": {
+        "pl_rade": 0,
+        "pl_radeerr1": 351,
+        "pl_radeerr2": 351,
+        "pl_masse": 2911,
+        "pl_masseerr1": 3020,
+        "pl_masseerr2": 3020,
+        "pl_bmasse": 2903,
+        "pl_bmasseerr1": 3013,
+        "pl_bmasseerr2": 3013,
+        "pl_cmasse": 3523,
+        "pl_cmasseerr1": 3523,
+        "pl_cmasseerr2": 3523,
+        "pl_msinie": 3503,
+        "pl_msinieerr1": 3504,
+        "pl_msinieerr2": 3504
+      },
+      "nonpositive_unflagged_centers": {
+        "pl_rade": 0,
+        "pl_masse": 0,
+        "pl_bmasse": 0,
+        "pl_cmasse": 0,
+        "pl_msinie": 0
+      },
+      "limit_flags": {
+        "pl_orbincllim": {
+          "-1": 3,
+          "0": 825,
+          "1": 0,
+          "missing": 2699,
+          "other": 0
+        },
+        "pl_radelim": {
+          "-1": 2,
+          "0": 3525,
+          "1": 0,
+          "missing": 0,
+          "other": 0
+        },
+        "pl_masselim": {
+          "-1": 0,
+          "0": 507,
+          "1": 109,
+          "missing": 2911,
+          "other": 0
+        },
+        "pl_bmasselim": {
+          "-1": 0,
+          "0": 514,
+          "1": 110,
+          "missing": 2903,
+          "other": 0
+        },
+        "pl_cmasselim": {
+          "-1": 0,
+          "0": 4,
+          "1": 0,
+          "missing": 3523,
+          "other": 0
+        },
+        "pl_msinielim": {
+          "-1": 0,
+          "0": 23,
+          "1": 1,
+          "missing": 3503,
+          "other": 0
+        }
+      },
+      "best_mass_provenance": {
+        "missing": 2903,
+        "Mass": 616,
+        "Msini": 6,
+        "Msin(i)/sin(i)": 2
+      },
+      "solution_types": {
+        "Published Confirmed": 3527
+      }
+    },
+    "PSCompPars": {
+      "rows": 6473,
+      "planets": 6473,
+      "planets_with_multiple_rows": 0,
+      "excess_rows_per_name": 0,
+      "excess_rows_per_name_and_reference": null,
+      "exact_duplicate_projected_rows": 0,
+      "missing": {
+        "pl_rade": 50,
+        "pl_radeerr1": 1980,
+        "pl_radeerr2": 1980,
+        "pl_bmasse": 31,
+        "pl_bmasseerr1": 3343,
+        "pl_bmasseerr2": 3343
+      },
+      "nonpositive_unflagged_centers": {
+        "pl_rade": 0,
+        "pl_bmasse": 0
+      },
+      "limit_flags": {
+        "pl_radelim": {
+          "-1": 5,
+          "0": 6418,
+          "1": 0,
+          "missing": 50,
+          "other": 0
+        },
+        "pl_bmasselim": {
+          "-1": 13,
+          "0": 6204,
+          "1": 225,
+          "missing": 31,
+          "other": 0
+        }
+      },
+      "best_mass_provenance": {
+        "M-R relationship": 3035,
+        "Mass": 2498,
+        "Msini": 925,
+        "Msin(i)/sin(i)": 15
+      },
+      "solution_types": {}
+    },
+    "PSCompPars-R4": {
+      "rows": 3929,
+      "planets": 3929,
+      "planets_with_multiple_rows": 0,
+      "excess_rows_per_name": 0,
+      "excess_rows_per_name_and_reference": null,
+      "exact_duplicate_projected_rows": 0,
+      "missing": {
+        "pl_rade": 0,
+        "pl_radeerr1": 679,
+        "pl_radeerr2": 679,
+        "pl_bmasse": 0,
+        "pl_bmasseerr1": 2973,
+        "pl_bmasseerr2": 2973
+      },
+      "nonpositive_unflagged_centers": {
+        "pl_rade": 0,
+        "pl_bmasse": 0
+      },
+      "limit_flags": {
+        "pl_radelim": {
+          "-1": 2,
+          "0": 3927,
+          "1": 0,
+          "missing": 0,
+          "other": 0
+        },
+        "pl_bmasselim": {
+          "-1": 2,
+          "0": 3775,
+          "1": 152,
+          "missing": 0,
+          "other": 0
+        }
+      },
+      "best_mass_provenance": {
+        "M-R relationship": 2817,
+        "Mass": 841,
+        "Msini": 267,
+        "Msin(i)/sin(i)": 4
+      },
+      "solution_types": {}
+    }
+  },
+  "primary_funnel_R4": {
+    "confirmed defaults": 6400,
+    "positive radius at or below cap": 3527,
+    "unflagged radius": 3525,
+    "both finite nonzero radius errors with expected signs": 3174,
+    "best mass provenance Mass": 607,
+    "positive finite mass": 607,
+    "unflagged mass": 505,
+    "both finite nonzero mass errors with expected signs": 505,
+    "passes literature vetting": 503
+  },
+  "primary_funnel_R5": {
+    "confirmed defaults": 6400,
+    "positive radius at or below cap": 3659,
+    "unflagged radius": 3657,
+    "both finite nonzero radius errors with expected signs": 3293,
+    "best mass provenance Mass": 645,
+    "positive finite mass": 645,
+    "unflagged mass": 540,
+    "both finite nonzero mass errors with expected signs": 540,
+    "passes literature vetting": 537
+  },
+  "PS_best_mass_disagreement_in_confirmed_default_R4_Mass": 0,
+  "samples_by_radius_cap": {
+    "ps-default": {
+      "3": {
+        "planets": 414,
+        "hosts": 290,
+        "discovery_methods": {
+          "Transit": 398,
+          "Radial Velocity": 15,
+          "Transit Timing Variations": 1
+        },
+        "detection_flags": {
+          "tran_flag": 414,
+          "rv_flag": 333,
+          "ttv_flag": 103
+        },
+        "mass_provenance": {
+          "Mass": 414
+        },
+        "radius": {
+          "range": [
+            0.64,
+            3.0
+          ],
+          "median_signal_over_lower_error": 26.214864864864865,
+          "median_signal_over_upper_error": 24.229332255730405,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            11.174875621890548,
+            17.259803921568626,
+            24.085526315789473,
+            35.47708333333333,
+            55.356249999999996
+          ],
+          "fraction_precision_ge_10": 0.9347826086956522,
+          "fraction_precision_le_2": 0.0024154589371980675,
+          "fraction_precision_1p5_to_2p5": 0.014492753623188406,
+          "fraction_asymmetric": 0.463768115942029,
+          "max_fractional_lower_error": 0.6263736263736263,
+          "max_fractional_upper_error": 0.7032967032967034,
+          "nonpositive_lower_endpoints": []
+        },
+        "mass": {
+          "range": [
+            0.07,
+            119.9
+          ],
+          "median_signal_over_lower_error": 5.414285714285715,
+          "median_signal_over_upper_error": 5.266386554621849,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            2.225868055555556,
+            3.264266304347826,
+            5.203448275862069,
+            8.836172909039707,
+            12.546873045653532
+          ],
+          "fraction_precision_ge_10": 0.17632850241545894,
+          "fraction_precision_le_2": 0.07729468599033816,
+          "fraction_precision_1p5_to_2p5": 0.10144927536231885,
+          "fraction_asymmetric": 0.49033816425120774,
+          "max_fractional_lower_error": 0.8285714285714286,
+          "max_fractional_upper_error": 1.940630797773655,
+          "nonpositive_lower_endpoints": []
+        }
+      },
+      "4": {
+        "planets": 503,
+        "hosts": 333,
+        "discovery_methods": {
+          "Transit": 485,
+          "Radial Velocity": 17,
+          "Transit Timing Variations": 1
+        },
+        "detection_flags": {
+          "tran_flag": 503,
+          "rv_flag": 394,
+          "ttv_flag": 139
+        },
+        "mass_provenance": {
+          "Mass": 503
+        },
+        "radius": {
+          "range": [
+            0.64,
+            4.0
+          ],
+          "median_signal_over_lower_error": 26.552631578947366,
+          "median_signal_over_upper_error": 24.689999999999998,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            11.0,
+            17.57272727272727,
+            24.557377049180328,
+            36.23809523809524,
+            55.93034013605442
+          ],
+          "fraction_precision_ge_10": 0.9244532803180915,
+          "fraction_precision_le_2": 0.0019880715705765406,
+          "fraction_precision_1p5_to_2p5": 0.017892644135188866,
+          "fraction_asymmetric": 0.46322067594433397,
+          "max_fractional_lower_error": 0.6263736263736263,
+          "max_fractional_upper_error": 0.7032967032967034,
+          "nonpositive_lower_endpoints": []
+        },
+        "mass": {
+          "range": [
+            0.07,
+            119.9
+          ],
+          "median_signal_over_lower_error": 5.4,
+          "median_signal_over_upper_error": 5.285714285714286,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            2.2109201213346816,
+            3.2264957264957266,
+            5.206896551724138,
+            8.695540308747855,
+            13.362703962703964
+          ],
+          "fraction_precision_ge_10": 0.18091451292246521,
+          "fraction_precision_le_2": 0.08151093439363817,
+          "fraction_precision_1p5_to_2p5": 0.11332007952286283,
+          "fraction_asymmetric": 0.5168986083499006,
+          "max_fractional_lower_error": 0.8285714285714286,
+          "max_fractional_upper_error": 1.940630797773655,
+          "nonpositive_lower_endpoints": []
+        }
+      },
+      "5": {
+        "planets": 537,
+        "hosts": 356,
+        "discovery_methods": {
+          "Transit": 517,
+          "Radial Velocity": 19,
+          "Transit Timing Variations": 1
+        },
+        "detection_flags": {
+          "tran_flag": 537,
+          "rv_flag": 421,
+          "ttv_flag": 153
+        },
+        "mass_provenance": {
+          "Mass": 537
+        },
+        "radius": {
+          "range": [
+            0.64,
+            5.0
+          ],
+          "median_signal_over_lower_error": 26.552631578947366,
+          "median_signal_over_upper_error": 24.82142857142857,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            11.000000000000002,
+            17.5,
+            24.557377049180328,
+            36.55555555555556,
+            55.9243537414966
+          ],
+          "fraction_precision_ge_10": 0.925512104283054,
+          "fraction_precision_le_2": 0.00186219739292365,
+          "fraction_precision_1p5_to_2p5": 0.0186219739292365,
+          "fraction_asymmetric": 0.46368715083798884,
+          "max_fractional_lower_error": 0.6263736263736263,
+          "max_fractional_upper_error": 0.7032967032967034,
+          "nonpositive_lower_endpoints": []
+        },
+        "mass": {
+          "range": [
+            0.07,
+            119.9
+          ],
+          "median_signal_over_lower_error": 5.428571428571429,
+          "median_signal_over_upper_error": 5.333333333333333,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            2.214155712841254,
+            3.2580645161290325,
+            5.216589861751152,
+            8.782608695652174,
+            13.8
+          ],
+          "fraction_precision_ge_10": 0.186219739292365,
+          "fraction_precision_le_2": 0.08193668528864059,
+          "fraction_precision_1p5_to_2p5": 0.10800744878957169,
+          "fraction_asymmetric": 0.5195530726256983,
+          "max_fractional_lower_error": 0.8285714285714286,
+          "max_fractional_upper_error": 1.940630797773655,
+          "nonpositive_lower_endpoints": []
+        }
+      }
+    },
+    "ps-brown-dwarf-stress": {
+      "3": {
+        "planets": 415,
+        "hosts": 291,
+        "discovery_methods": {
+          "Transit": 399,
+          "Radial Velocity": 15,
+          "Transit Timing Variations": 1
+        },
+        "detection_flags": {
+          "tran_flag": 415,
+          "rv_flag": 334,
+          "ttv_flag": 103
+        },
+        "mass_provenance": {
+          "Mass": 415
+        },
+        "radius": {
+          "range": [
+            0.64,
+            3.0
+          ],
+          "median_signal_over_lower_error": 26.2,
+          "median_signal_over_upper_error": 24.17105263157895,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            11.156666666666666,
+            17.21764705882353,
+            23.999999999999996,
+            35.42916666666667,
+            55.349999999999994
+          ],
+          "fraction_precision_ge_10": 0.9325301204819277,
+          "fraction_precision_le_2": 0.004819277108433735,
+          "fraction_precision_1p5_to_2p5": 0.014457831325301205,
+          "fraction_asymmetric": 0.4650602409638554,
+          "max_fractional_lower_error": 0.6263736263736263,
+          "max_fractional_upper_error": 8.000000014274269,
+          "nonpositive_lower_endpoints": []
+        },
+        "mass": {
+          "range": [
+            0.07,
+            7310.053361
+          ],
+          "median_signal_over_lower_error": 5.428571428571429,
+          "median_signal_over_upper_error": 5.285714285714286,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            2.2270833333333333,
+            3.266032608695652,
+            5.206896551724138,
+            8.853944562899787,
+            12.545403377110693
+          ],
+          "fraction_precision_ge_10": 0.1783132530120482,
+          "fraction_precision_le_2": 0.07710843373493977,
+          "fraction_precision_1p5_to_2p5": 0.10120481927710843,
+          "fraction_asymmetric": 0.4891566265060241,
+          "max_fractional_lower_error": 0.8285714285714286,
+          "max_fractional_upper_error": 1.940630797773655,
+          "nonpositive_lower_endpoints": []
+        }
+      },
+      "4": {
+        "planets": 504,
+        "hosts": 334,
+        "discovery_methods": {
+          "Transit": 486,
+          "Radial Velocity": 17,
+          "Transit Timing Variations": 1
+        },
+        "detection_flags": {
+          "tran_flag": 504,
+          "rv_flag": 395,
+          "ttv_flag": 139
+        },
+        "mass_provenance": {
+          "Mass": 504
+        },
+        "radius": {
+          "range": [
+            0.64,
+            4.0
+          ],
+          "median_signal_over_lower_error": 26.502631578947366,
+          "median_signal_over_upper_error": 24.630714285714284,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            11.0,
+            17.534090909090907,
+            24.535513667657572,
+            36.19047619047619,
+            55.92884353741496
+          ],
+          "fraction_precision_ge_10": 0.9226190476190477,
+          "fraction_precision_le_2": 0.003968253968253968,
+          "fraction_precision_1p5_to_2p5": 0.017857142857142856,
+          "fraction_asymmetric": 0.4642857142857143,
+          "max_fractional_lower_error": 0.6263736263736263,
+          "max_fractional_upper_error": 8.000000014274269,
+          "nonpositive_lower_endpoints": []
+        },
+        "mass": {
+          "range": [
+            0.07,
+            7310.053361
+          ],
+          "median_signal_over_lower_error": 5.414285714285715,
+          "median_signal_over_upper_error": 5.292857142857143,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            2.2117290192113246,
+            3.2286324786324787,
+            5.211743206737645,
+            8.758894878706199,
+            13.354662004662003
+          ],
+          "fraction_precision_ge_10": 0.18253968253968253,
+          "fraction_precision_le_2": 0.08134920634920635,
+          "fraction_precision_1p5_to_2p5": 0.1130952380952381,
+          "fraction_asymmetric": 0.5158730158730159,
+          "max_fractional_lower_error": 0.8285714285714286,
+          "max_fractional_upper_error": 1.940630797773655,
+          "nonpositive_lower_endpoints": []
+        }
+      },
+      "5": {
+        "planets": 538,
+        "hosts": 357,
+        "discovery_methods": {
+          "Transit": 518,
+          "Radial Velocity": 19,
+          "Transit Timing Variations": 1
+        },
+        "detection_flags": {
+          "tran_flag": 538,
+          "rv_flag": 422,
+          "ttv_flag": 153
+        },
+        "mass_provenance": {
+          "Mass": 538
+        },
+        "radius": {
+          "range": [
+            0.64,
+            5.0
+          ],
+          "median_signal_over_lower_error": 26.502631578947366,
+          "median_signal_over_upper_error": 24.755714285714284,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            11.0,
+            17.375,
+            24.535513667657572,
+            36.532051282051285,
+            55.92285714285715
+          ],
+          "fraction_precision_ge_10": 0.9237918215613383,
+          "fraction_precision_le_2": 0.0037174721189591076,
+          "fraction_precision_1p5_to_2p5": 0.01858736059479554,
+          "fraction_asymmetric": 0.4646840148698885,
+          "max_fractional_lower_error": 0.6263736263736263,
+          "max_fractional_upper_error": 8.000000014274269,
+          "nonpositive_lower_endpoints": []
+        },
+        "mass": {
+          "range": [
+            0.07,
+            7310.053361
+          ],
+          "median_signal_over_lower_error": 5.428571428571429,
+          "median_signal_over_upper_error": 5.333333333333334,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            2.214964610717897,
+            3.2585483870967744,
+            5.219406041986687,
+            8.789991796554553,
+            13.8
+          ],
+          "fraction_precision_ge_10": 0.18773234200743494,
+          "fraction_precision_le_2": 0.08178438661710037,
+          "fraction_precision_1p5_to_2p5": 0.10780669144981413,
+          "fraction_asymmetric": 0.5185873605947955,
+          "max_fractional_lower_error": 0.8285714285714286,
+          "max_fractional_upper_error": 1.940630797773655,
+          "nonpositive_lower_endpoints": []
+        }
+      }
+    },
+    "ps-expanded": {
+      "3": {
+        "planets": 504,
+        "hosts": 346,
+        "discovery_methods": {
+          "Transit": 488,
+          "Radial Velocity": 15,
+          "Transit Timing Variations": 1
+        },
+        "detection_flags": {
+          "tran_flag": 504,
+          "rv_flag": 353,
+          "ttv_flag": 137
+        },
+        "mass_provenance": {
+          "Mass": 504
+        },
+        "radius": {
+          "range": [
+            0.29631048,
+            3.0
+          ],
+          "median_signal_over_lower_error": 24.354166666666664,
+          "median_signal_over_upper_error": 22.767184852361048,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            6.236306306306307,
+            13.806818181818183,
+            22.633333333333333,
+            32.90217391304347,
+            51.6869395711501
+          ],
+          "fraction_precision_ge_10": 0.8492063492063492,
+          "fraction_precision_le_2": 0.015873015873015872,
+          "fraction_precision_1p5_to_2p5": 0.03571428571428571,
+          "fraction_asymmetric": 0.501984126984127,
+          "max_fractional_lower_error": 0.6263736263736263,
+          "max_fractional_upper_error": 0.7053941908713692,
+          "nonpositive_lower_endpoints": []
+        },
+        "mass": {
+          "range": [
+            0.065,
+            749.9
+          ],
+          "median_signal_over_lower_error": 4.681159420289855,
+          "median_signal_over_upper_error": 4.666666666666667,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            1.3888966245738705,
+            2.4669471153846154,
+            4.6609195402298855,
+            7.7046875,
+            11.933173076923078
+          ],
+          "fraction_precision_ge_10": 0.14682539682539683,
+          "fraction_precision_le_2": 0.18452380952380953,
+          "fraction_precision_1p5_to_2p5": 0.14484126984126985,
+          "fraction_asymmetric": 0.5555555555555556,
+          "max_fractional_lower_error": 1.0,
+          "max_fractional_upper_error": 5.410029498525074,
+          "nonpositive_lower_endpoints": [
+            "Kepler-37 b",
+            "Kepler-444 e"
+          ]
+        }
+      },
+      "4": {
+        "planets": 613,
+        "hosts": 399,
+        "discovery_methods": {
+          "Transit": 595,
+          "Radial Velocity": 17,
+          "Transit Timing Variations": 1
+        },
+        "detection_flags": {
+          "tran_flag": 613,
+          "rv_flag": 420,
+          "ttv_flag": 182
+        },
+        "mass_provenance": {
+          "Mass": 613
+        },
+        "radius": {
+          "range": [
+            0.29631048,
+            4.0
+          ],
+          "median_signal_over_lower_error": 24.89010989010989,
+          "median_signal_over_upper_error": 22.999999999999996,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            5.177922077922078,
+            13.666666666666666,
+            22.8125,
+            34.46666666666667,
+            51.70487329434699
+          ],
+          "fraction_precision_ge_10": 0.835236541598695,
+          "fraction_precision_le_2": 0.01631321370309951,
+          "fraction_precision_1p5_to_2p5": 0.04241435562805873,
+          "fraction_asymmetric": 0.5057096247960848,
+          "max_fractional_lower_error": 0.6263736263736263,
+          "max_fractional_upper_error": 0.7053941908713692,
+          "nonpositive_lower_endpoints": []
+        },
+        "mass": {
+          "range": [
+            0.065,
+            749.9
+          ],
+          "median_signal_over_lower_error": 4.666666666666667,
+          "median_signal_over_upper_error": 4.6085714285714285,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            1.4019774011299435,
+            2.4615384615384617,
+            4.583333333333334,
+            7.545454545454546,
+            12.066666666666674
+          ],
+          "fraction_precision_ge_10": 0.1500815660685155,
+          "fraction_precision_le_2": 0.18433931484502447,
+          "fraction_precision_1p5_to_2p5": 0.1500815660685155,
+          "fraction_asymmetric": 0.5791190864600326,
+          "max_fractional_lower_error": 1.0,
+          "max_fractional_upper_error": 5.410029498525074,
+          "nonpositive_lower_endpoints": [
+            "Kepler-37 b",
+            "Kepler-444 e"
+          ]
+        }
+      },
+      "5": {
+        "planets": 656,
+        "hosts": 427,
+        "discovery_methods": {
+          "Transit": 635,
+          "Radial Velocity": 20,
+          "Transit Timing Variations": 1
+        },
+        "detection_flags": {
+          "tran_flag": 656,
+          "rv_flag": 452,
+          "ttv_flag": 200
+        },
+        "mass_provenance": {
+          "Mass": 656
+        },
+        "radius": {
+          "range": [
+            0.29631048,
+            5.0
+          ],
+          "median_signal_over_lower_error": 24.99923228399152,
+          "median_signal_over_upper_error": 23.0,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            5.1269841269841265,
+            13.712121212121211,
+            22.798434852361048,
+            35.00814558761218,
+            53.5125
+          ],
+          "fraction_precision_ge_10": 0.836890243902439,
+          "fraction_precision_le_2": 0.01524390243902439,
+          "fraction_precision_1p5_to_2p5": 0.042682926829268296,
+          "fraction_asymmetric": 0.5030487804878049,
+          "max_fractional_lower_error": 0.6263736263736263,
+          "max_fractional_upper_error": 0.7053941908713692,
+          "nonpositive_lower_endpoints": []
+        },
+        "mass": {
+          "range": [
+            0.065,
+            749.9
+          ],
+          "median_signal_over_lower_error": 4.721153846153847,
+          "median_signal_over_upper_error": 4.666666666666667,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            1.3915847560515537,
+            2.4658074483655876,
+            4.640535847184321,
+            7.773809523809524,
+            12.543933708567854
+          ],
+          "fraction_precision_ge_10": 0.15701219512195122,
+          "fraction_precision_le_2": 0.18140243902439024,
+          "fraction_precision_1p5_to_2p5": 0.1448170731707317,
+          "fraction_asymmetric": 0.5807926829268293,
+          "max_fractional_lower_error": 1.65,
+          "max_fractional_upper_error": 5.410029498525074,
+          "nonpositive_lower_endpoints": [
+            "K2-98 b",
+            "Kepler-37 b",
+            "Kepler-444 e"
+          ]
+        }
+      }
+    },
+    "ps-deprojected": {
+      "3": {
+        "planets": 415,
+        "hosts": 290,
+        "discovery_methods": {
+          "Transit": 399,
+          "Radial Velocity": 15,
+          "Transit Timing Variations": 1
+        },
+        "detection_flags": {
+          "tran_flag": 415,
+          "rv_flag": 333,
+          "ttv_flag": 103
+        },
+        "mass_provenance": {
+          "Mass": 414,
+          "Msin(i)/sin(i)": 1
+        },
+        "radius": {
+          "range": [
+            0.64,
+            3.0
+          ],
+          "median_signal_over_lower_error": 26.2,
+          "median_signal_over_upper_error": 24.17105263157895,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            11.156666666666666,
+            17.21764705882353,
+            23.999999999999996,
+            35.42916666666667,
+            55.349999999999994
+          ],
+          "fraction_precision_ge_10": 0.9325301204819277,
+          "fraction_precision_le_2": 0.0024096385542168677,
+          "fraction_precision_1p5_to_2p5": 0.014457831325301205,
+          "fraction_asymmetric": 0.4650602409638554,
+          "max_fractional_lower_error": 0.6263736263736263,
+          "max_fractional_upper_error": 0.7032967032967034,
+          "nonpositive_lower_endpoints": []
+        },
+        "mass": {
+          "range": [
+            0.07,
+            119.9
+          ],
+          "median_signal_over_lower_error": 5.4,
+          "median_signal_over_upper_error": 5.247058823529412,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            2.2201388888888887,
+            3.26125,
+            5.2,
+            8.821599549422697,
+            12.545403377110693
+          ],
+          "fraction_precision_ge_10": 0.17590361445783131,
+          "fraction_precision_le_2": 0.07951807228915662,
+          "fraction_precision_1p5_to_2p5": 0.10361445783132531,
+          "fraction_asymmetric": 0.4891566265060241,
+          "max_fractional_lower_error": 0.8285714285714286,
+          "max_fractional_upper_error": 1.940630797773655,
+          "nonpositive_lower_endpoints": []
+        }
+      },
+      "4": {
+        "planets": 505,
+        "hosts": 333,
+        "discovery_methods": {
+          "Transit": 487,
+          "Radial Velocity": 17,
+          "Transit Timing Variations": 1
+        },
+        "detection_flags": {
+          "tran_flag": 505,
+          "rv_flag": 394,
+          "ttv_flag": 139
+        },
+        "mass_provenance": {
+          "Mass": 503,
+          "Msin(i)/sin(i)": 2
+        },
+        "radius": {
+          "range": [
+            0.64,
+            4.0
+          ],
+          "median_signal_over_lower_error": 26.45263157894737,
+          "median_signal_over_upper_error": 24.57142857142857,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            11.0,
+            17.5,
+            24.513650286134816,
+            36.14285714285714,
+            55.92734693877551
+          ],
+          "fraction_precision_ge_10": 0.9207920792079208,
+          "fraction_precision_le_2": 0.0039603960396039604,
+          "fraction_precision_1p5_to_2p5": 0.019801980198019802,
+          "fraction_asymmetric": 0.46534653465346537,
+          "max_fractional_lower_error": 0.6263736263736263,
+          "max_fractional_upper_error": 0.7032967032967034,
+          "nonpositive_lower_endpoints": []
+        },
+        "mass": {
+          "range": [
+            0.07,
+            119.9
+          ],
+          "median_signal_over_lower_error": 5.391304347826088,
+          "median_signal_over_upper_error": 5.247058823529412,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            2.153246753246753,
+            3.2058823529411766,
+            5.2,
+            8.636363636363635,
+            13.346620046620048
+          ],
+          "fraction_precision_ge_10": 0.1801980198019802,
+          "fraction_precision_le_2": 0.08514851485148515,
+          "fraction_precision_1p5_to_2p5": 0.11485148514851486,
+          "fraction_asymmetric": 0.5148514851485149,
+          "max_fractional_lower_error": 1.0091743119266054,
+          "max_fractional_upper_error": 1.940630797773655,
+          "nonpositive_lower_endpoints": [
+            "K2-266 b"
+          ]
+        }
+      },
+      "5": {
+        "planets": 539,
+        "hosts": 356,
+        "discovery_methods": {
+          "Transit": 519,
+          "Radial Velocity": 19,
+          "Transit Timing Variations": 1
+        },
+        "detection_flags": {
+          "tran_flag": 539,
+          "rv_flag": 421,
+          "ttv_flag": 153
+        },
+        "mass_provenance": {
+          "Mass": 537,
+          "Msin(i)/sin(i)": 2
+        },
+        "radius": {
+          "range": [
+            0.64,
+            5.0
+          ],
+          "median_signal_over_lower_error": 26.45263157894737,
+          "median_signal_over_upper_error": 24.689999999999998,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            11.0,
+            17.284313725490197,
+            24.513650286134816,
+            36.50854700854701,
+            55.92136054421769
+          ],
+          "fraction_precision_ge_10": 0.922077922077922,
+          "fraction_precision_le_2": 0.0037105751391465678,
+          "fraction_precision_1p5_to_2p5": 0.02040816326530612,
+          "fraction_asymmetric": 0.46567717996289426,
+          "max_fractional_lower_error": 0.6263736263736263,
+          "max_fractional_upper_error": 0.7032967032967034,
+          "nonpositive_lower_endpoints": []
+        },
+        "mass": {
+          "range": [
+            0.07,
+            119.9
+          ],
+          "median_signal_over_lower_error": 5.4,
+          "median_signal_over_upper_error": 5.3181818181818175,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            2.17012987012987,
+            3.2384615384615385,
+            5.206896551724138,
+            8.777018633540372,
+            13.8
+          ],
+          "fraction_precision_ge_10": 0.18552875695732837,
+          "fraction_precision_le_2": 0.08534322820037106,
+          "fraction_precision_1p5_to_2p5": 0.10946196660482375,
+          "fraction_asymmetric": 0.5176252319109462,
+          "max_fractional_lower_error": 1.0091743119266054,
+          "max_fractional_upper_error": 1.940630797773655,
+          "nonpositive_lower_endpoints": [
+            "K2-266 b"
+          ]
+        }
+      }
+    },
+    "pscomppars": {
+      "3": {
+        "planets": 499,
+        "hosts": 343,
+        "discovery_methods": {
+          "Transit": 483,
+          "Radial Velocity": 15,
+          "Transit Timing Variations": 1
+        },
+        "detection_flags": {
+          "tran_flag": 499,
+          "rv_flag": 351,
+          "ttv_flag": 128
+        },
+        "mass_provenance": {
+          "Mass": 499
+        },
+        "radius": {
+          "range": [
+            0.53,
+            3.0
+          ],
+          "median_signal_over_lower_error": 23.799999999999997,
+          "median_signal_over_upper_error": 22.599999999999998,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            6.980487804878049,
+            13.666666666666666,
+            22.299999999999997,
+            32.63805970149254,
+            50.595614035087706
+          ],
+          "fraction_precision_ge_10": 0.8537074148296593,
+          "fraction_precision_le_2": 0.01603206412825651,
+          "fraction_precision_1p5_to_2p5": 0.04609218436873747,
+          "fraction_asymmetric": 0.4188376753507014,
+          "max_fractional_lower_error": 0.6263736263736263,
+          "max_fractional_upper_error": 0.7032967032967034,
+          "nonpositive_lower_endpoints": []
+        },
+        "mass": {
+          "range": [
+            0.065,
+            749.9
+          ],
+          "median_signal_over_lower_error": 4.9,
+          "median_signal_over_upper_error": 4.695652173913044,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            1.550233918128655,
+            2.6313988095238097,
+            4.666666666666667,
+            7.7093750000000005,
+            11.948530076888286
+          ],
+          "fraction_precision_ge_10": 0.14829659318637275,
+          "fraction_precision_le_2": 0.156312625250501,
+          "fraction_precision_1p5_to_2p5": 0.13226452905811623,
+          "fraction_asymmetric": 0.5571142284569138,
+          "max_fractional_lower_error": 1.0,
+          "max_fractional_upper_error": 5.410029498525074,
+          "nonpositive_lower_endpoints": [
+            "Kepler-444 e"
+          ]
+        }
+      },
+      "4": {
+        "planets": 604,
+        "hosts": 394,
+        "discovery_methods": {
+          "Transit": 586,
+          "Radial Velocity": 17,
+          "Transit Timing Variations": 1
+        },
+        "detection_flags": {
+          "tran_flag": 604,
+          "rv_flag": 417,
+          "ttv_flag": 171
+        },
+        "mass_provenance": {
+          "Mass": 604
+        },
+        "radius": {
+          "range": [
+            0.53,
+            4.0
+          ],
+          "median_signal_over_lower_error": 24.354166666666664,
+          "median_signal_over_upper_error": 22.798434852361048,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            6.3752860411899315,
+            13.666666666666666,
+            22.7,
+            34.62543859649122,
+            51.19923245614041
+          ],
+          "fraction_precision_ge_10": 0.847682119205298,
+          "fraction_precision_le_2": 0.016556291390728478,
+          "fraction_precision_1p5_to_2p5": 0.04966887417218543,
+          "fraction_asymmetric": 0.42218543046357615,
+          "max_fractional_lower_error": 0.6263736263736263,
+          "max_fractional_upper_error": 0.7032967032967034,
+          "nonpositive_lower_endpoints": []
+        },
+        "mass": {
+          "range": [
+            0.065,
+            749.9
+          ],
+          "median_signal_over_lower_error": 4.871794871794871,
+          "median_signal_over_upper_error": 4.666666666666667,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            1.499074074074074,
+            2.594865186360032,
+            4.666666666666667,
+            7.7046875,
+            12.187906976744193
+          ],
+          "fraction_precision_ge_10": 0.152317880794702,
+          "fraction_precision_le_2": 0.16225165562913907,
+          "fraction_precision_1p5_to_2p5": 0.14072847682119205,
+          "fraction_asymmetric": 0.5811258278145696,
+          "max_fractional_lower_error": 1.0,
+          "max_fractional_upper_error": 5.410029498525074,
+          "nonpositive_lower_endpoints": [
+            "Kepler-444 e"
+          ]
+        }
+      },
+      "5": {
+        "planets": 647,
+        "hosts": 421,
+        "discovery_methods": {
+          "Transit": 626,
+          "Radial Velocity": 20,
+          "Transit Timing Variations": 1
+        },
+        "detection_flags": {
+          "tran_flag": 647,
+          "rv_flag": 447,
+          "ttv_flag": 189
+        },
+        "mass_provenance": {
+          "Mass": 647
+        },
+        "radius": {
+          "range": [
+            0.53,
+            5.0
+          ],
+          "median_signal_over_lower_error": 24.428571428571427,
+          "median_signal_over_upper_error": 22.8125,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            6.382151029748284,
+            13.666666666666666,
+            22.7,
+            35.099999999999994,
+            53.329565217391306
+          ],
+          "fraction_precision_ge_10": 0.8500772797527048,
+          "fraction_precision_le_2": 0.015455950540958269,
+          "fraction_precision_1p5_to_2p5": 0.05100463678516229,
+          "fraction_asymmetric": 0.42194744976816073,
+          "max_fractional_lower_error": 0.6263736263736263,
+          "max_fractional_upper_error": 0.7032967032967034,
+          "nonpositive_lower_endpoints": []
+        },
+        "mass": {
+          "range": [
+            0.065,
+            749.9
+          ],
+          "median_signal_over_lower_error": 4.9361702127659575,
+          "median_signal_over_upper_error": 4.75,
+          "conservative_precision_percentiles_10_25_50_75_90": [
+            1.4886868686868688,
+            2.6190476190476195,
+            4.7105263157894735,
+            7.8538461538461535,
+            12.587499999999999
+          ],
+          "fraction_precision_ge_10": 0.15919629057187018,
+          "fraction_precision_le_2": 0.15919629057187018,
+          "fraction_precision_1p5_to_2p5": 0.13292117465224113,
+          "fraction_asymmetric": 0.5842349304482226,
+          "max_fractional_lower_error": 1.0,
+          "max_fractional_upper_error": 5.410029498525074,
+          "nonpositive_lower_endpoints": [
+            "Kepler-444 e"
+          ]
+        }
+      }
+    }
+  },
+  "composite_comparison": {
+    "primary_names_in_composite_R4": 503,
+    "different_radius_for_common_planet": 0,
+    "different_mass_for_common_planet": 0,
+    "PSCompPars_R4_with_distinct_mass_radius_references": 101
+  }
+}
