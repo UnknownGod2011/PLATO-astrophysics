@@ -18,6 +18,10 @@ Across 503 planets around 333 hosts, the median precision proxy is 24.6 for radi
 | How are predictions, recovery and numerical accuracy checked? | [Validation methods](docs/validation.md) and [likelihood tests](tests/test_model.py) |
 | What does the fitted relation reveal and where does it fall short? | [Results and discussion](docs/results.md) |
 
+## Follow-up benchmark
+
+The [low-SNR benchmark](docs/benchmark.md) adds the Wolfgang, Rogers & Ford additive-scatter law, an original-unit observation model shared across the four families, and repeated recovery and nested host validation. Benchmark inputs, run manifests, and outputs use separate paths. The original fit and validation files remain available at the paths below.
+
 ## Reproduce from the frozen snapshot
 
 Run commands from the repository root with Python 3.12. On Windows PowerShell, create and activate the virtual environment with the first two commands. On macOS or Linux, use `python3.12 -m venv .venv` and `source .venv/bin/activate`.

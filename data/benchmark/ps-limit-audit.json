@@ -1,0 +1,101 @@
+{
+  "source": "Frozen Planetary Systems TAP snapshot",
+  "all_ps": {
+    "upper_flags": 386,
+    "lower_flags": 12,
+    "source_reviewed_point_flags": 2
+  },
+  "published_confirmed_default": {
+    "upper_flags": 152,
+    "lower_flags": 9
+  },
+  "by_reported_radius_cut": {
+    "3": {
+      "upper_flags": 96,
+      "lower_flags": 0,
+      "source_reviewed_point_flags": [],
+      "metadata_eligible_upper_flags": 91,
+      "metadata_eligible_hosts": 63,
+      "metadata_eligible_references": 42,
+      "metadata_eligible_with_both_mass_errors": 0,
+      "point_detection_disagreements": [],
+      "remaining_bound_like_rows": 91,
+      "remaining_bound_like_median_earth_masses": 7.7,
+      "eligible_upper_flags_by_source_class": {
+        "unreviewed_source": 50,
+        "posterior_quantile": 30,
+        "combined_rv_ttv_bound": 5,
+        "reported_3sigma_bound": 3,
+        "dynamical_stability_cap": 2,
+        "injection_recovery_curve": 1
+      },
+      "valid_events_from_archive_fields_alone": 0,
+      "published_recovery_curve_candidates": [
+        "GJ 341 b"
+      ]
+    },
+    "4": {
+      "upper_flags": 109,
+      "lower_flags": 0,
+      "source_reviewed_point_flags": [
+        "Kepler-47 b"
+      ],
+      "metadata_eligible_upper_flags": 102,
+      "metadata_eligible_hosts": 73,
+      "metadata_eligible_references": 48,
+      "metadata_eligible_with_both_mass_errors": 2,
+      "point_detection_disagreements": [
+        "HD 28109 d",
+        "HIP 9618 b"
+      ],
+      "remaining_bound_like_rows": 100,
+      "remaining_bound_like_median_earth_masses": 8.05,
+      "eligible_upper_flags_by_source_class": {
+        "unreviewed_source": 56,
+        "posterior_quantile": 30,
+        "reported_3sigma_bound": 5,
+        "combined_rv_ttv_bound": 5,
+        "dynamical_stability_cap": 3,
+        "point_despite_upper_flag": 2,
+        "injection_recovery_curve": 1
+      },
+      "valid_events_from_archive_fields_alone": 0,
+      "published_recovery_curve_candidates": [
+        "GJ 341 b"
+      ]
+    },
+    "5": {
+      "upper_flags": 113,
+      "lower_flags": 0,
+      "source_reviewed_point_flags": [
+        "KOI-94 c",
+        "Kepler-47 b"
+      ],
+      "metadata_eligible_upper_flags": 105,
+      "metadata_eligible_hosts": 76,
+      "metadata_eligible_references": 51,
+      "metadata_eligible_with_both_mass_errors": 2,
+      "point_detection_disagreements": [
+        "HD 28109 d",
+        "HIP 9618 b"
+      ],
+      "remaining_bound_like_rows": 103,
+      "remaining_bound_like_median_earth_masses": 8.2,
+      "eligible_upper_flags_by_source_class": {
+        "unreviewed_source": 59,
+        "posterior_quantile": 30,
+        "reported_3sigma_bound": 5,
+        "combined_rv_ttv_bound": 5,
+        "dynamical_stability_cap": 3,
+        "point_despite_upper_flag": 2,
+        "injection_recovery_curve": 1
+      },
+      "valid_events_from_archive_fields_alone": 0,
+      "published_recovery_curve_candidates": [
+        "GJ 341 b"
+      ]
+    }
+  },
+  "snapshot_sha256": "d8a2b9925412241c1ff14554b28943b904181621889aae66023a180ffbe0dd3a",
+  "source_review_utf8_lf_sha256": "d7283a5d674d8287a34afb75a87e561e3e503ace70eeb0b2872548c2d7df4457"
+}

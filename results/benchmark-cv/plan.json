@@ -1,0 +1,67 @@
+{
+  "sample": "data/clean/ps-default.csv",
+  "sample_sha256": "edca68bf742895aa4371d200ad8baff10bbd2814bfe9c75451ad794a45a69d2d",
+  "max_reported_radius": 4,
+  "outer_split_seeds": [
+    5383001,
+    5383002
+  ],
+  "outer_folds": 3,
+  "inner_folds": 2,
+  "candidate_order": [
+    "normal",
+    "robust",
+    "curved",
+    "wrf"
+  ],
+  "fit_seed": 271828,
+  "fit_quadrature_order": 10,
+  "score_quadrature_order": 18,
+  "chains": 4,
+  "posterior_method": "adaptive Student-t mixture importance with PSIS; NUTS if diagnostics fail",
+  "importance_proposals": 640,
+  "importance_draws": 512,
+  "draws_and_warmup_by_attempt": {
+    "outer": [
+      [
+        280,
+        300
+      ],
+      [
+        500,
+        450
+      ],
+      [
+        850,
+        650
+      ]
+    ],
+    "inner": [
+      [
+        240,
+        250
+      ],
+      [
+        450,
+        400
+      ],
+      [
+        750,
+        600
+      ]
+    ]
+  },
+  "diagnostic_targets": {
+    "max_rhat": 1.01,
+    "min_bulk_ess": 400,
+    "min_tail_ess": 400,
+    "min_bfmi": 0.3,
+    "divergences": 0,
+    "tree_depth_10_or_more": 0
+  },
+  "outer_predictive_draws": 4096,
+  "measurement_rule": "archive",
+  "selection_rule": "Maximum total inner conditional log score, ties in candidate order",
+  "outer_metric": "Conditional log density per Earth mass, same catalogue reports and host folds",
+  "assignments_sha256": "428e66b98fca9367658e8bce7b61cd341f6f96228789ba7e9ab71605cf3c84d3"
+}

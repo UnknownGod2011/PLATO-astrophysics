@@ -1,0 +1,14 @@
+reference_token,pl_name,source_class,source_url,source_location,evidence
+BARONE_ET_AL_2025,HD 28109 d,point_despite_upper_flag,https://doi.org/10.1051/0004-6361/202556791,Table 2 and Section 5,"TTV dynamical mass is 5.8 +0.9/-1.1 Earth masses. The RV-only semi-amplitude carries an upper limit."
+POLANSKI_ET_AL__2024,HIP 9618 b,point_despite_upper_flag,https://arxiv.org/html/2405.14786,Table 4 (TOI-1471.01),"Published point mass 8.3 +1.7/-1.7 Earth masses. The companion TOI-1471.02 has the upper limit."
+BONOMO_ET_AL_2023,,posterior_quantile,https://arxiv.org/html/2304.05773,Section 3.2 and Table 10,"68.27th posterior percentile is reported for distributions consistent with zero, including undetected Doppler signals."
+MARCY_ET_AL__2014,,posterior_quantile,https://doi.org/10.1088/0067-0049/210/2/20,Table 2 note d,95th percentile of MCMC mass distribution.
+BORUCKI_ET_AL__2013,,combined_rv_ttv_bound,https://doi.org/10.1126/science.1234702,Table 1 and Supplement Table S4,95th-percentile maximum mass constraints derived from RV and transit timing analyses.
+POLANSKI_ET_AL__2024,,reported_3sigma_bound,https://arxiv.org/html/2405.14786,Sections III and V and Table 4,3-sigma upper mass constraints derived from a heterogeneous RV model fit. The archive value does not give the sampling distribution of the reporting statistic.
+FABRYCKY_ET_AL__2012,,dynamical_stability_cap,https://arxiv.org/html/1201.5415,Section 4.1 and Table 3,Maximum masses are based on the assumed long-term dynamical stability of the systems.
+STEFFEN_ET_AL__2013,,nominal_ttv_bound,https://arxiv.org/html/1208.3499,Section 3.4 and Table 5,"For Kepler-52/53/58, archived values match the analytic zero-free-eccentricity TTV mass plus the quoted one-sigma error. The paper separately lists much weaker dynamical stability caps."
+FUKUI_ET_AL__2021,,posterior_quantile,https://arxiv.org/html/2107.05430,Section 3.5 and Table 7,The three parenthesised masses are 95% upper bounds from the joint photodynamical analysis.
+HORI_ET_AL_2024,,posterior_quantile,https://arxiv.org/html/2405.12637,Section 3.4.3 and Table 5,The four 2-sigma upper bounds are posterior boundaries from the joint RV and transit analysis.
+DITOMASSO_ET_AL__2025,GJ 341 b,injection_recovery_curve,https://ntrs.nasa.gov/api/citations/20250003492/downloads/DiTomasso.pdf?attachment=true,Section 5.2 and Figure 7,"Known-period RV nondetection. Recovery is 71.4% at 2.9 Earth masses and 99.8% at 4.0. A source-specific model would use the recovery function, with 500 trials per injected mass."
+OROSZ_ET_AL__2019,Kepler-47 b,limit_despite_point_flag,https://doi.org/10.3847/1538-3881/ab0ca0,Section 4,"The one-sigma mass range from the photodynamical fit extends from zero to 25.8 Earth masses."
+WEISS_ET_AL__2013,KOI-94 c,limit_despite_point_flag,https://doi.org/10.1088/0004-637X/768/1/14,Abstract and Section 4,The reported mass interval extends to zero and the authors characterise the result as only an upper limit.
