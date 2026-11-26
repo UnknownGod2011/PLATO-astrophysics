@@ -1,0 +1,63 @@
+{
+  "design": {
+    "design_seed": 73452,
+    "truth": "curved",
+    "precision": 2,
+    "sample_size": 160
+  },
+  "kind": "curved",
+  "seed": 337025,
+  "attempts": [
+    {
+      "warmup": 360,
+      "draws": 450,
+      "target": 0.94,
+      "pass": true,
+      "chains": 4,
+      "draws_per_chain": 450,
+      "divergences": 0,
+      "max_rhat": 1.0091153847676668,
+      "min_bulk_ess": 1405.5442549717827,
+      "min_tail_ess": 1111.4534393774243,
+      "max_relative_mcse_mean": 0.02672167414003436,
+      "min_bfmi": 1.0019309386946242,
+      "max_tree_depth": 5,
+      "tree_depth_10_or_more": 0
+    }
+  ],
+  "importance": {
+    "optimizer_success": true,
+    "optimizer_iterations": 9,
+    "optimizer_evaluations": 13,
+    "optimizer_status": 0,
+    "map_gradient_max": 3.3078627552640683e-06,
+    "map_log_target": -451.5672627313561,
+    "clipped_hessian_eigenvalues": 0,
+    "hessian_condition": 52.754064642325055,
+    "proposals": 1536,
+    "proposal_components": 2,
+    "pareto_k": 0.16840006330444074,
+    "good_k": 0.6861653411940724,
+    "importance_ess": 1141.9394263010452,
+    "raw_importance_ess": 1142.9811963897964,
+    "max_smoothed_weight": 0.002628113957674046,
+    "importance_passed": true,
+    "attempts": [
+      {
+        "proposals": 1536,
+        "proposal_components": 2,
+        "pareto_k": 0.16840006330444074,
+        "good_k": 0.6861653411940724,
+        "importance_ess": 1141.9394263010452,
+        "raw_importance_ess": 1142.9811963897964,
+        "max_smoothed_weight": 0.002628113957674046,
+        "importance_passed": true
+      }
+    ],
+    "elapsed_seconds": 5.732212599832565
+  },
+  "score_mae": 0.0036337817195032443,
+  "score_delta_elpd": 0.05221132287033514,
+  "score_quadrature_mae": 1.0125627523949188e-08,
+  "score_quadrature_max_error": 6.223976400931974e-07
+}

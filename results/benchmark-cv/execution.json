@@ -1,0 +1,16 @@
+{
+  "plan_sha256": "722bd05be000828777aadf79e4c054d22f2c3b50e7ee61d5c3017cefc1f39708",
+  "model_sha256": "5fd5cf739cabab570ce80737fe8cbed6ded6a1043008add9d20a5544c92e3332",
+  "importance_sha256": "0d4bdddce2b379dfe012fce2e17e53a384a932ba021ea7f84ebd375dfe45147d",
+  "python": "3.12.6",
+  "software": {
+    "pymc": "5.28.5",
+    "pytensor": "2.38.3",
+    "arviz": "0.23.4",
+    "numpy": "2.4.6",
+    "scipy": "1.18.1",
+    "numpyro": "0.22.0",
+    "jax": "0.12.1"
+  },
+  "backend": "default"
+}

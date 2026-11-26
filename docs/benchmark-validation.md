@@ -14,6 +14,22 @@ The response is the reported mass in Earth masses for a planet whose host was ab
 
 Report the sum of held-out log scores, central 50% and 90% coverage, tail rates, interval width and median absolute error, with breakdowns by planet radius and mass precision. The precision proxy is the mass centre divided by its larger quoted error. Precision strata depend on the realised outcome, so their coverage is a descriptive check on the same subset for each model. Nominal coverage within an outcome-selected stratum would require forecasts that also condition on that selection. Report each outer partition separately and the average of the two. Each planet contributes once per partition to each fixed family and to the selected rule. Comparisons average repeat-level contributions for each host before computing the descriptive paired host standard error. Training sets overlap and both partitions reuse the same catalogue, so these errors and repeat-to-repeat disagreement describe variation rather than a formal independent-replication interval. [Cross-validation uncertainty](https://doi.org/10.1080/01621459.2023.2197686)
 
+## Results on held-out hosts
+
+All 72 split fits passed their posterior checks. The initial importance proposal failed for one robust inner fit. A broader proposal and attempted NUTS escalation were investigated. Re-expressing the Beta mixture weight in Normal probability coordinates preserved its prior and produced a satisfactory importance fit for this fold. The accepted run had Pareto \(k=0.440\), importance-weight ESS 1,100 and the same held-out assignment. The checkpoint record identifies which fits preceded the proposal change. [Fit diagnostics](../results/benchmark-cv/fit_diagnostics.csv) · [Execution record](../results/benchmark-cv/execution-tail-retry.json)
+
+| Model | Mean held-out log score, 503 planets | Difference vs Gaussian (host SE) | 90% coverage, all | 90% coverage, precision ≤2 |
+|---|---:|---:|---:|---:|
+| Gaussian log scatter | −1324.85 | reference | 90.9% | 87.8% |
+| Two-width log scatter | −1321.49 | +3.36 (5.14) | 89.9% | 87.8% |
+| Curved log scatter | −1295.24 | +29.61 (14.75) | 88.9% | 85.4% |
+| Wolfgang additive scatter | −1458.78 | −133.93 (28.42) | 95.0% | 90.2% |
+
+Inner training chose the curved family in every outer fold. Its aggregate gain over Gaussian scatter was +32.00 and +27.23 in the two partitions, and each of the six fold-level contrasts was positive. Of the average +29.61 units, +24.40 (host SE 11.67) came from the 266 planets whose precision proxy exceeded five. The 41 weakest reports supplied just +0.13 (host SE 1.83). The curved model's weak-report coverage was lower than the two power laws by one report's worth on average. This subgroup cannot distinguish their average predictive scores. Wolfgang's higher coverage came with wider intervals over the full sample and a lower density at observed masses. It is also affected by the iron cap and historical priors in addition to additive population scatter. [All strata](../results/benchmark-cv/calibration.csv) · [Paired contrasts](../results/benchmark-cv/contrasts.csv) · [Precision contrasts](../results/benchmark-cv/precision_contrasts.csv) · [Training-only selections](../results/benchmark-cv/selections.csv)
+
+![Predictive rank calibration and paired differences for two host fold assignments](../figures/benchmark/benchmark-cv.png)
+
+
 ## Reproduce
 
 ```text

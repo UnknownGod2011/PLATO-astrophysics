@@ -1,0 +1,14 @@
+{
+  "criterion": "Mean independent-test log score on paired grid at target 2; archive errors",
+  "min_cell_count": 11,
+  "scores": {
+    "curved": -2.8307128868181817,
+    "robust": -2.8387320318181817,
+    "normal": -2.8437522531818185,
+    "wrf": -2.9867113900000004
+  },
+  "finalists": [
+    "curved",
+    "robust"
+  ]
+}

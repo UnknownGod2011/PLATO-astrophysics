@@ -1,0 +1,67 @@
+{
+  "sample": "data/clean/ps-default.csv",
+  "input_sha256": "edca68bf742895aa4371d200ad8baff10bbd2814bfe9c75451ad794a45a69d2d",
+  "planets": 503,
+  "hosts": 333,
+  "errors": "archive",
+  "seed": 5383030,
+  "warmup_per_chain": 350,
+  "target_accept": 0.95,
+  "max_radius_report": 4,
+  "radius_integration_nodes": [
+    8,
+    32
+  ],
+  "iron_cap_at_two": 63.450896277512626,
+  "nuts_diagnostics": {
+    "chains": 4,
+    "draws_per_chain": 500,
+    "divergences": 0,
+    "max_rhat": 1.007473627957793,
+    "min_bulk_ess": 725.3443782235485,
+    "min_tail_ess": 602.7845692026525,
+    "max_relative_mcse_mean": 0.03935212364795885,
+    "min_bfmi": 0.8488534638973415,
+    "max_tree_depth": 5,
+    "tree_depth_10_or_more": 0
+  },
+  "importance_diagnostics": {
+    "optimizer_success": false,
+    "optimizer_iterations": 24,
+    "optimizer_evaluations": 30,
+    "optimizer_status": 2,
+    "map_gradient_max": 1.0695317980135725e-05,
+    "map_log_target": -1467.1497515741232,
+    "clipped_hessian_eigenvalues": 0,
+    "hessian_condition": 198.0789831084134,
+    "proposals": 1536,
+    "proposal_components": 2,
+    "pareto_k": 0.5946781199949569,
+    "good_k": 0.6861653411940724,
+    "importance_ess": 694.6498805218404,
+    "raw_importance_ess": 630.0571758243927,
+    "max_smoothed_weight": 0.01746208149309627,
+    "importance_passed": true,
+    "attempts": [
+      {
+        "proposals": 1536,
+        "proposal_components": 2,
+        "pareto_k": 0.5946781199949569,
+        "good_k": 0.6861653411940724,
+        "importance_ess": 694.6498805218404,
+        "raw_importance_ess": 630.0571758243927,
+        "max_smoothed_weight": 0.01746208149309627,
+        "importance_passed": true
+      }
+    ],
+    "elapsed_seconds": 13.150940099963918
+  },
+  "software": {
+    "python": "3.12.6",
+    "pymc": "5.28.5",
+    "pytensor": "2.38.3",
+    "numpyro": "0.22.0",
+    "jax": "0.12.1",
+    "arviz": "0.23.4"
+  }
+}

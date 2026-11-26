@@ -183,25 +183,29 @@ def aggregate(out, completed):
     pd.DataFrame(rows).to_csv(out/"recovery.csv", index=False, float_format="%.9g")
     cols = ["n", "target", "kind", "errors"]
     passed = fits.loc[fits.passed]
-    summary = passed.groupby(cols, as_index=False).agg(
-        datasets=("rep", "size"), mean_log_score=("mean_log_score", "mean"),
-        score_mcse=("mean_log_score", "sem"), coverage=("report_coverage", "mean"),
-        coverage_mcse=("report_coverage", "sem"), coverage_50=("report_coverage_50", "mean"),
-        median_interval_width=("test_interval_width", "median"),
-        negative_report_fraction=("negative_train_fraction", "mean"),
-        design_precision=("median_design_precision", "mean"), radius_precision=("median_radius_precision", "mean"),
-    )
-    summary.to_csv(out/"prediction.csv", index=False, float_format="%.9g")
+    metrics = {
+        "datasets": ("rep", "size"), "mean_log_score": ("mean_log_score", "mean"),
+        "score_mcse": ("mean_log_score", "sem"), "coverage": ("report_coverage", "mean"),
+        "coverage_mcse": ("report_coverage", "sem"), "coverage_50": ("report_coverage_50", "mean"),
+        "median_interval_width": ("test_interval_width", "median"),
+        "negative_report_fraction": ("negative_train_fraction", "mean"),
+        "design_precision": ("median_design_precision", "mean"), "radius_precision": ("median_radius_precision", "mean"),
+    }
+    passed.groupby(cols, as_index=False).agg(**metrics).to_csv(out/"prediction.csv", index=False, float_format="%.9g")
+    passed.groupby(["truth", *cols], as_index=False).agg(**metrics).to_csv(
+        out/"prediction-by-truth.csv", index=False, float_format="%.9g")
     contrast_rows = []
     for (size, target), data in passed.groupby(["n","target"]):
-        paired = data.pivot(index=["rep","truth"], columns=["kind","errors"], values="mean_log_score")
-        for first, second in combinations(paired.columns, 2):
+        paired = data.pivot(index=["rep","truth"], columns=["kind","errors"], values=["mean_log_score","report_coverage"])
+        for first, second in combinations(paired["mean_log_score"].columns, 2):
             if (first[0]==second[0]) == (first[1]==second[1]):
                 continue
-            delta = (paired[second]-paired[first]).dropna()
+            delta = (paired["mean_log_score"][second]-paired["mean_log_score"][first]).dropna()
+            calibration = (paired["report_coverage"][second]-paired["report_coverage"][first]).dropna()
             if len(delta):
                 contrast_rows.append({"n":size, "target":target, "reference":"/".join(first),
-                                      "candidate":"/".join(second), "count":len(delta), "mean":delta.mean(), "mcse":delta.sem()})
+                                      "candidate":"/".join(second), "count":len(delta), "mean":delta.mean(), "mcse":delta.sem(),
+                                      "coverage_delta":calibration.mean(), "coverage_delta_mcse":calibration.sem()})
     pd.DataFrame(contrast_rows).to_csv(out/"paired-scores.csv", index=False)
     return fits, intervals
 

@@ -112,16 +112,18 @@ def execution_record(output, plan_fingerprint, checkpoints):
         "backend": os.environ.get("PLATO_BENCHMARK_BACKEND", "default"),
     }
     record["robust_rescue"] = True
+    record["normal_tail_retry"] = True
     execution = output / "execution.json"
     content = json.dumps(record, indent=2) + "\n"
     if execution.exists():
         recorded = execution.read_text(encoding="utf-8")
         previous = json.loads(recorded)
-        if any(previous[key] != record[key] for key in ("plan_sha256", "model_sha256", "software")):
-            raise ValueError("Cannot resume with a different split plan, measurement model, or environment.")
-        if recorded != content and not (output / "execution-continuation.json").exists():
-            record["pre_rescue_checkpoints"] = sorted(p.name for p in checkpoints.glob("*.json"))
-            atomic_text(output / "execution-continuation.json", json.dumps(record, indent=2) + "\n")
+        if any(previous[key] != record[key] for key in ("plan_sha256", "software")):
+            raise ValueError("Cannot resume with a different split plan or environment.")
+        continuation = output / "execution-tail-retry.json"
+        if recorded != content and not continuation.exists():
+            record["completed_checkpoint_names_on_resume"] = sorted(p.name for p in checkpoints.glob("*.json"))
+            atomic_text(continuation, json.dumps(record, indent=2) + "\n")
         content = recorded
     else:
         atomic_text(execution, content)
@@ -162,6 +164,17 @@ def fold_fit(args, fingerprint, train, test, kind, repeat, outer, inner=0):
     attempts.append(key | design | {"engine": "importance", "attempt": 0, "seed": seed,
                     "passed": bool(passed), "elapsed_seconds": time.perf_counter()-start}
                     | {name: value for name, value in diagnostics.items() if name not in {"attempts", "elapsed_seconds"}})
+    if not passed and kind == "robust":
+        start = time.perf_counter()
+        try:
+            idata, diagnostics = fit_importance(train, kind, order=ORDER, seed=seed+1, proposals=768,
+                                                draws=1024, normal_tail=True)
+        except (FloatingPointError, np.linalg.LinAlgError) as error:
+            diagnostics = {"importance_passed": False, "importance_error": str(error)}
+        passed = diagnostics["importance_passed"]
+        attempts.append(key | design | {"engine": "importance_normal_tail", "attempt": -1, "seed": seed+1,
+                        "passed": bool(passed), "elapsed_seconds": time.perf_counter()-start}
+                        | {name: value for name, value in diagnostics.items() if name not in {"attempts", "elapsed_seconds"}})
     if not passed:
         for attempt, (draws, tune) in enumerate(FIT_LEVELS[stage], start=1):
             seed = int(np.random.SeedSequence(seed_prefix+[attempt]).generate_state(1)[0])
@@ -323,9 +336,13 @@ def benchmark(args, fingerprint, partitions, frame):
     scored = pd.DataFrame(scored).drop(columns="inner_fold")
     validate_planets(scored, frame)
     contrasts = compare(scored)
+    precision = pd.cut(scored.precision, [0,2,5,np.inf], labels=["≤2","2–5",">5"])
+    precision_contrasts = pd.concat([compare(group).assign(precision=str(label))
+                                     for label,group in scored.groupby(precision, observed=True)])
     outputs = {
         "predictions": scored, "fit_diagnostics": pd.DataFrame(attempts), "selections": pd.DataFrame(decisions),
-        "inner_scores": pd.DataFrame(selection_scores), "calibration": summarise(scored), "contrasts": contrasts,
+        "inner_scores": pd.DataFrame(selection_scores), "calibration": summarise(scored),
+        "contrasts": contrasts, "precision_contrasts": precision_contrasts,
     }
     for name, data in outputs.items():
         atomic_text(args.output / f"{name}.csv", data.to_csv(index=False, lineterminator="\n"))
