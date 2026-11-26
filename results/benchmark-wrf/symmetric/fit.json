@@ -1,0 +1,77 @@
+{
+  "sample": "data/clean/ps-default.csv",
+  "input_sha256": "edca68bf742895aa4371d200ad8baff10bbd2814bfe9c75451ad794a45a69d2d",
+  "planets": 503,
+  "hosts": 333,
+  "errors": "symmetric",
+  "seed": 5383031,
+  "warmup_per_chain": 350,
+  "target_accept": 0.95,
+  "max_radius_report": 4,
+  "radius_integration_nodes": [
+    8,
+    32
+  ],
+  "iron_cap_at_two": 63.450896277512626,
+  "nuts_diagnostics": {
+    "chains": 4,
+    "draws_per_chain": 500,
+    "divergences": 0,
+    "max_rhat": 1.0046071952796203,
+    "min_bulk_ess": 540.0263173037887,
+    "min_tail_ess": 348.66859096220344,
+    "max_relative_mcse_mean": 0.04742826078986104,
+    "min_bfmi": 0.6839874595498256,
+    "max_tree_depth": 6,
+    "tree_depth_10_or_more": 0
+  },
+  "importance_diagnostics": {
+    "optimizer_success": true,
+    "optimizer_iterations": 23,
+    "optimizer_evaluations": 27,
+    "optimizer_status": 0,
+    "map_gradient_max": 8.646469827610501e-07,
+    "map_log_target": -1467.4608768800504,
+    "clipped_hessian_eigenvalues": 0,
+    "hessian_condition": 202.20582803856038,
+    "proposals": 3072,
+    "proposal_components": 3,
+    "pareto_k": 0.6579025854471316,
+    "good_k": 0.7,
+    "importance_ess": 2054.443374903263,
+    "raw_importance_ess": 2021.4064951765195,
+    "max_smoothed_weight": 0.00442883571723256,
+    "importance_passed": true,
+    "attempts": [
+      {
+        "proposals": 1536,
+        "proposal_components": 2,
+        "pareto_k": 0.715648931454645,
+        "good_k": 0.6861653411940724,
+        "importance_ess": 678.5770734537037,
+        "raw_importance_ess": 689.9282441950846,
+        "max_smoothed_weight": 0.015019779567886268,
+        "importance_passed": false
+      },
+      {
+        "proposals": 3072,
+        "proposal_components": 3,
+        "pareto_k": 0.6579025854471316,
+        "good_k": 0.7,
+        "importance_ess": 2054.443374903263,
+        "raw_importance_ess": 2021.4064951765195,
+        "max_smoothed_weight": 0.00442883571723256,
+        "importance_passed": true
+      }
+    ],
+    "elapsed_seconds": 9.794738300144672
+  },
+  "software": {
+    "python": "3.12.6",
+    "pymc": "5.28.5",
+    "pytensor": "2.38.3",
+    "numpyro": "0.22.0",
+    "jax": "0.12.1",
+    "arviz": "0.23.4"
+  }
+}

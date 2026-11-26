@@ -1,0 +1,79 @@
+{
+  "design": {
+    "design_seed": 73452,
+    "truth": "curved",
+    "precision": 2,
+    "sample_size": 160
+  },
+  "kind": "robust",
+  "seed": 337024,
+  "attempts": [
+    {
+      "warmup": 360,
+      "draws": 450,
+      "target": 0.94,
+      "pass": false,
+      "chains": 4,
+      "draws_per_chain": 450,
+      "divergences": 0,
+      "max_rhat": 1.0073264040044405,
+      "min_bulk_ess": 610.4554012685896,
+      "min_tail_ess": 346.5586565765254,
+      "max_relative_mcse_mean": 0.04242163814415631,
+      "min_bfmi": 0.7903724606531031,
+      "max_tree_depth": 6,
+      "tree_depth_10_or_more": 0
+    },
+    {
+      "warmup": 510,
+      "draws": 750,
+      "target": 0.97,
+      "pass": true,
+      "chains": 4,
+      "draws_per_chain": 750,
+      "divergences": 0,
+      "max_rhat": 1.0029775278566604,
+      "min_bulk_ess": 1017.031562025603,
+      "min_tail_ess": 678.5849796222454,
+      "max_relative_mcse_mean": 0.03600730061223625,
+      "min_bfmi": 0.9066516719172549,
+      "max_tree_depth": 6,
+      "tree_depth_10_or_more": 0
+    }
+  ],
+  "importance": {
+    "optimizer_success": true,
+    "optimizer_iterations": 13,
+    "optimizer_evaluations": 16,
+    "optimizer_status": 0,
+    "map_gradient_max": 2.418620834974358e-06,
+    "map_log_target": -455.2110878704166,
+    "clipped_hessian_eigenvalues": 0,
+    "hessian_condition": 499.49510368208456,
+    "proposals": 1536,
+    "proposal_components": 2,
+    "pareto_k": 0.6205182357218383,
+    "good_k": 0.6861653411940724,
+    "importance_ess": 579.1919208100611,
+    "raw_importance_ess": 583.651065021584,
+    "max_smoothed_weight": 0.015845295591410447,
+    "importance_passed": true,
+    "attempts": [
+      {
+        "proposals": 1536,
+        "proposal_components": 2,
+        "pareto_k": 0.6205182357218383,
+        "good_k": 0.6861653411940724,
+        "importance_ess": 579.1919208100611,
+        "raw_importance_ess": 583.651065021584,
+        "max_smoothed_weight": 0.015845295591410447,
+        "importance_passed": true
+      }
+    ],
+    "elapsed_seconds": 7.56382909999229
+  },
+  "score_mae": 0.005801672737698528,
+  "score_delta_elpd": 0.00850355349374654,
+  "score_quadrature_mae": 8.658163085789594e-08,
+  "score_quadrature_max_error": 2.2771996164294706e-06
+}

@@ -229,22 +229,39 @@ def plot_recovery(root, phase, path):
     table = pd.read_csv(root/phase/"recovery.csv").query("truth=='balanced' and errors=='archive'")
     quantities = ["median_mass_at_2", "log_slope_at_2", "log68_scatter_at_2"]
     titles = ["Median mass at 2 Earth radii", "Local log–log slope", "Intrinsic log-mass spread"]
+    targets = sorted(table.target.unique())
+    single_target = len(targets) == 1
+    abbreviations = {"curved": "Curved", "normal": "Gaussian", "robust": "Two-width", "wrf": "Wolfgang"}
+    markers = {"curved": "o", "normal": "s", "robust": "D", "wrf": "^"}
     fig, axes = plt.subplots(2,3,figsize=(11.6,6.4),sharey=True,layout="constrained")
+    if single_target:
+        fig.suptitle(f"Target mass precision {targets[0]:g}σ")
     for n, group in zip(SIZE, axes):
         for quantity, title, axis in zip(quantities, titles, group):
             data = table.loc[(table.n==n) & (table.quantity==quantity)]
-            for i, (kind, family) in enumerate(data.groupby("kind", sort=False)):
-                x = family.target.to_numpy()+.037*(i-1.5)
+            families = list(data.groupby("kind", sort=False))
+            for i, (kind, family) in enumerate(families):
+                offset = .045*(i-(len(families)-1)/2)
+                family = family.sort_values("target")
+                x = [i] if single_target else family.target.to_numpy()+offset
                 p = family.interval_coverage.to_numpy()
-                axis.errorbar(x,p,yerr=[np.maximum(p-family.wilson_low,0),np.maximum(family.wilson_high-p,0)],
-                              fmt="o-", ms=4, capsize=2, lw=1, label=LABELS[kind], color=COLORS[kind])
+                interval = [np.maximum(p-family.wilson_low.to_numpy(),0),
+                            np.maximum(family.wilson_high.to_numpy()-p,0)]
+                axis.errorbar(x,p,yerr=interval,fmt=markers[kind],ms=4,capsize=2,lw=1,
+                              label=LABELS[kind],color=COLORS[kind])
             axis.axhline(.90,color=".45",ls="--",lw=.8)
-            axis.set(title=f"{title}\n{n} planets", ylim=(.0,1.055), xticks=sorted(table.target.unique()))
+            axis.set(title=f"{title}\n{n} planets", ylim=(.0,1.055))
+            if single_target:
+                axis.set_xticks(range(len(families)), labels=[abbreviations[k] for k, _ in families])
+                axis.set_xlim(-.5,len(families)-.5)
+            else:
+                axis.set_xticks(targets)
             axis.spines[["top","right"]].set_visible(False)
         group[0].set_ylabel("90% interval coverage")
-    for axis in axes[-1]:
-        axis.set_xlabel("Target mass precision")
-    axes[0,0].legend(frameon=False, fontsize=7, loc="lower right")
+    if not single_target:
+        for axis in axes[-1]:
+            axis.set_xlabel("Target mass precision")
+        axes[0,0].legend(frameon=False,fontsize=7,loc="lower right")
     path.parent.mkdir(parents=True, exist_ok=True)
     for ext in ("png","pdf"):
         fig.savefig(path.with_suffix("."+ext), dpi=210)
