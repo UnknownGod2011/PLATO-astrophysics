@@ -78,12 +78,20 @@ def estimate(train, kind, errors, seed, allow_refit, prior_attempt=None):
         if diag["importance_passed"]:
             return idata, diag | {"engine": "importance", "passed": True}
     if prior_attempt is not None and kind == "robust":
-        try:
-            idata, alternate = fit_importance(train, kind, errors, ORDER, seed, SCORE_DRAWS, 640, normal_tail=True)
-        except (FloatingPointError, np.linalg.LinAlgError) as exc:
-            diag["alternate_error"] = str(exc)
-        else:
-            diag = alternate | {"retry": "normal coordinates for the Beta weight", "first_pareto_k": diag.get("pareto_k")}
+        first_k = diag.get("pareto_k")
+        attempts = diag.get("attempts", [])
+        for count, shift in ((640, 0), (1536, 1)):
+            try:
+                idata, alternate = fit_importance(train, kind, errors, ORDER, seed+shift, SCORE_DRAWS,
+                                                  count, normal_tail=True)
+            except (FloatingPointError, np.linalg.LinAlgError) as exc:
+                diag["alternate_error"] = str(exc)
+                continue
+            attempts.extend(entry | {"proposal_seed": seed+shift, "normal_tail": True}
+                            for entry in alternate["attempts"])
+            diag = alternate | {"retry": "normal coordinates for the Beta weight",
+                                "first_pareto_k": first_k, "proposal_seed": seed+shift,
+                                "attempts": attempts}
             if alternate["importance_passed"]:
                 return idata, diag | {"engine": "importance", "passed": True}
     if not allow_refit:
@@ -159,7 +167,11 @@ def aggregate(out, completed):
         | {"attempt": i} | attempt
         for record in completed for i, attempt in enumerate(record["diagnostics"].get("attempts", []), start=1)
     ]
-    pd.DataFrame(attempts).to_csv(out/"proposal-attempts.csv", index=False, float_format="%.9g")
+    attempt_table = pd.DataFrame(attempts)
+    for table in (fits, attempt_table):
+        if "proposal_seed" in table:
+            table["proposal_seed"] = table["proposal_seed"].astype("Int64")
+    attempt_table.to_csv(out/"proposal-attempts.csv", index=False, float_format="%.9g")
     intervals = pd.DataFrame([p for r in completed for p in r["parameters"]])
     for column in ("attempts",):
         if column in fits:

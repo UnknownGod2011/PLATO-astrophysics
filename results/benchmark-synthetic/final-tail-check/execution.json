@@ -1,0 +1,16 @@
+{
+  "plan": "../final/plan.json",
+  "original_fits": "../final/fits.csv",
+  "policy": "Resume final with --retry-proposal and the same frozen cache. Retry only failed two-width fits in Normal probability coordinates.",
+  "proposal_draws_by_attempt": [
+    640,
+    1536
+  ],
+  "proposal_seed_offsets": [
+    0,
+    1
+  ],
+  "accepted_original": 252,
+  "accepted_after_first_retry": 254,
+  "accepted_after_diagnostic_retries": 256
+}
